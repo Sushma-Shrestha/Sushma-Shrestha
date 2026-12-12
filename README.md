@@ -1,163 +1,71 @@
+<h1 align="center">Hi, I'm Sushma 👋</h1>
 
 <p align="center">
-		<img alt="Sushma's Welcome Message"
-			 src="https://readme-typing-svg.herokuapp.com?size=30&background=45E5FF00&center=true&vCenter=true&lines=%F0%9F%91%8B%F0%9F%8F%BC+Hi+there!+I'm+Sushma">
-  <br />
-<!-- 	<img src="https://profile-counter.glitch.me/Sushma-Shrestha/count.svg" /> -->
+  <b>Full Stack Developer · Nuxt / Vue · Laravel · TypeScript</b><br/>
+  Reading, UK · Building clean, fast web and mobile apps · Growing into Data &amp; AI
 </p>
-<h3 align="center">Solution/App Developer from Reading, UK</h3>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=Sushma-Shrestha" alt="Sushma-Shrestha" /></a> </p>
-
-## 🙋‍♂️ About Me
-
-- 📱 I am Solution/App developer with experience in Nuxt.js, Vue.js, and Laravel
-
-- 🌱 I’m currently honing my skills in **Data, AI and ML**
-
-- 💬 Ask me about **UI/UX, Scrum, and more.**
-
-- ⚡ Fun fact **I am a foodie. I code, design, and cook up a storm**
-
-- 📫 How to reach me **sushma9037@gmail.com**
-
-## Connect with me:
-<p align="left" style="margin-bottom: 10px;">
-    <a href="https://twitter.com/SushmaS04828202" target="blank">
-        <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Sushma Shrestha" height="30" width="40" />
-    </a>
-    <a href = "https://www.linkedin.com/in/sushma-shrestha-67a0a4236/" target="blank">
-        <img align="center" src="https://img.icons8.com/fluent/48/000000/linkedin.png" alt="Sushma Shrestha" height="30" width="40" />
-    </a>
-</p>
-
-## 🚀 Languages and Tools:
-
-<div align="center">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sushma-Shrestha&layout=compact" />
- </div>
- <hr>
-
-<table style="margin: auto;" align="center">
-    <tr>
-        <td align="center" width="96">
-            <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> 
-                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="bootstrap" width="40" height="40"/>
-            </a> 
-        </td>
-        <td align="center" width="96">
-            <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> 
-                <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> 
-            </a> 
-        </td>
-        <td align="center" width="96">
-            <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> 
-            </a> 
-       </td>
-        <td align="center" width="96">
-            <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-            </a> 
-        </td>
-        <td align="center" width="96">
-            <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-            </a> 
-       </td>
-        <td align="center" width="96">
-        <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-            <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> 
-        </a> 
-        </td>
-        <td align="center" width="96">
-            <a href="https://www.php.net" target="_blank" rel="noreferrer"> 
-                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> 
-            </a> 
-        </td>
-        <td align="center" width="96">
-            <a href="https://laravel.com" target="_blank" rel="noreferrer"> 
-                <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Laravel.svg" alt="css3" width="40" height="40" /> 
-            </a>
-        </td>
-        <td align="center" width="96">
-            <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-            </a> 
-        </td>
-        <td align="center" width="96">
-            <a href="https://postman.com" target="_blank" rel="noreferrer"> 
-                <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> 
-            </a> 
-        </td>
-    </tr>
-    <tr>
-       <td align="center" width="96">
-            <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> 
-                <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> 
-            </a> 
-       </td>
-       <td align="center" width="96">
-            <a href="https://flutter.dev" target="_blank" rel="noreferrer"> 
-                <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> 
-            </a> 
-       </td>
-       <td align="center" width="96">
-            <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-                <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
-            </a> 
-        </td>
-       <td align="center" width="96">
-            <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> 
-            </a> 
-       </td>
-       <td align="center" width="96">
-            <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> 
-                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> 
-            </a> 
-       </td>
-        <td align="center" width="96">
-            <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-            </a> 
-        </td>
-        <td align="center" width="96">
-            <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> 
-                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-original.svg" alt="photoshop" width="40" height="40"/> 
-            </a> 
-        </td>
-        <td align="center" width="96">
-            <a href="https://www.adobe.com/products/illustrator.html" target="_blank" rel="noreferrer"> 
-                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/illustrator/illustrator-line.svg" alt="illustrator" width="40" height="40"/> 
-            </a> 
-        </td>
-        <td align="center" width="96">
-            <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> 
-                <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/xd/xd-original.svg" alt="xd" width="40" height="40"/> 
-            </a> 
-        </td>
-        <td align="center" width="96">
-            <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
-            </a> 
-        </td>
-    </tr>
-    </table>
-<hr><br/>
-
-## 📊 Current Streaks
 
 <p align="center">
-    <a href="https://github-readme-streak-stats.herokuapp.com/?user=sushma-shrestha&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0">
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Sushma's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=sushma-shrestha&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0"/>
-    </a>
-</p><br/>
+  <a href="https://www.linkedin.com/in/sushma-shrestha-67a0a4236/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:sushma9037@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://sushma1.com.np"><img src="https://img.shields.io/badge/Portfolio-1f3d36?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+</p>
 
-## 📊 My Github Stats
+---
 
- <p align="center">
-    <a href="https://github-readme-stats.vercel.app/api?username=sushma-shrestha&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117"><img alt="Sushma's Github Stats" src="https://github-readme-stats.vercel.app/api?username=sushma-shrestha&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" /></a>
-    </p>
-  
+### About me
 
+- 💼 Full stack developer who builds web apps with **Nuxt.js, Vue.js and Laravel**, and mobile apps with **Flutter**
+- 🎨 I care about **UI/UX**: I design in Figma and build the interface myself
+- 🤝 Comfortable working in **Scrum** teams, from sprint planning to delivery
+- 🌱 Currently learning **Python, data analysis and machine learning**
+- 🔎 **Open to Frontend and Full Stack Developer roles in the UK**
+- 🍳 Off the keyboard I'm a foodie who loves to cook
 
+### ⭐ Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Sushma-Shrestha/applytrack">ApplyTrack</a></h4>
+      A job-application tracker with a pipeline analytics dashboard, a drag-and-drop kanban board and a <b>CV-to-job-description skills matcher</b>.<br/><br/>
+      <img src="https://img.shields.io/badge/Nuxt_3-00DC82?logo=nuxt.js&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Pinia-F7D336?logo=vue.js&logoColor=black"/> <img src="https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white"/><br/><br/>
+      <a href="https://sushma-shrestha.github.io/applytrack/"><b>▶ Live demo</b></a> · <a href="https://github.com/Sushma-Shrestha/applytrack">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Sushma-Shrestha/quiz_master">Quiz Master</a></h4>
+      A quiz app built on the Next.js App Router with Supabase for auth and data. It has unit tests, coverage reports and a production-ready Docker setup.<br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white"/><br/><br/>
+      <a href="https://github.com/Sushma-Shrestha/quiz_master">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Sushma-Shrestha/Mileage-updater">Mileage Tracker</a></h4>
+      A Nuxt 4 app that logs mileage straight into an Excel workbook in OneDrive. It signs in with MSAL, uses the Microsoft Graph API and edits the file in the browser with SheetJS.<br/><br/>
+      <img src="https://img.shields.io/badge/Nuxt_4-00DC82?logo=nuxt.js&logoColor=white"/> <img src="https://img.shields.io/badge/Microsoft_Graph-0078D4?logo=microsoft&logoColor=white"/> <img src="https://img.shields.io/badge/SheetJS-217346?logo=microsoftexcel&logoColor=white"/><br/><br/>
+      <a href="https://github.com/Sushma-Shrestha/Mileage-updater">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Sushma-Shrestha/TMDB-vue-project">TMDB Movie Explorer</a></h4>
+      A Vue 3 + Vite app for browsing movies with the TMDB API. There's also a <a href="https://github.com/Sushma-Shrestha/TMDB-Movie-App">Flutter version</a> for mobile.<br/><br/>
+      <img src="https://img.shields.io/badge/Vue_3-4FC08D?logo=vue.js&logoColor=white"/> <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white"/> <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white"/><br/><br/>
+      <a href="https://github.com/Sushma-Shrestha/TMDB-vue-project">Code</a>
+    </td>
+  </tr>
+</table>
+
+### 🛠️ Tech stack
+
+**Frontend:** &nbsp;
+<img src="https://skillicons.dev/icons?i=vue,nuxtjs,react,nextjs,ts,js,tailwind,bootstrap,html,css" height="36" alt="Frontend skills"/>
+
+**Backend & data:** &nbsp;
+<img src="https://skillicons.dev/icons?i=laravel,php,nodejs,mysql,supabase,firebase,python" height="36" alt="Backend skills"/>
+
+**Mobile, tools & design:** &nbsp;
+<img src="https://skillicons.dev/icons?i=flutter,dart,docker,git,github,linux,postman,figma,ps,ai,xd" height="36" alt="Tools"/>
+
+---
+
+<p align="center"><i>Thanks for stopping by. Feel free to reach out about roles or collaborations ✨</i></p>
